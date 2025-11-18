@@ -1,0 +1,7 @@
+{
+  "name": "Upto Location and Booking (Perfect)",
+  "description": "An elegant and modern web application for booking movie tickets, event passes, and restaurant tables. Discover new releases, upcoming events, and top-rated dining experiences in your city.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
